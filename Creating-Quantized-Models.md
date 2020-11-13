@@ -27,3 +27,17 @@ TO BE ADDED!
 TO BE ADDED!
 ```
 
+## Memory footprint of quantised models
+Memory footprint increases nearly linearly with the number of threads.
+### tiny11, 1 thread
+
+| Mini-batch 32, shortlist  | Mini-batch 32, no shortlist | Mini-batch 1, shortlist | Mini-batch 1, noshortlist |
+| ------------- | ------------- | --------------| -------------|
+| 227 MB  | 181 MB   | 177 MB | 132 MB| 
+
+### base, 1 thread
+
+| Mini-batch 32, shortlist  | Mini-batch 32, no shortlist | Mini-batch 1, shortlist | Mini-batch 1, noshortlist |
+| ------------- | ------------- | --------------| -------------|
+| 423 MB  | 377 MB   | 287 MB | 242 MB| 
+
